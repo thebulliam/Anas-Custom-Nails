@@ -16,36 +16,36 @@ const Galeria = () => {
       id: 1,
       name: "Rosa Chicle Chrome",
       description: "Efecto espejo intenso en rosa chicle",
-      designImg: "/images/designs/design1.png",
-      fullImg: "/images/nails/nail1.jpg"
+      designImg: "/img/1.jpg",
+      fullImg: "/img/2.jpg"
     },
     {
       id: 2,
       name: "Negro Mate con Líneas Doradas",
       description: "Estilo minimalista y elegante",
-      designImg: "/images/designs/design2.png",
-      fullImg: "/images/nails/nail2.jpg"
+      designImg: "/img/1.jpg",
+      fullImg: "/img/2.jpg"
     },
     {
       id: 3,
       name: "Floral Rosa y Negro",
       description: "Diseño romántico con flores delicadas",
-      designImg: "/images/designs/design3.png",
-      fullImg: "/images/nails/nail3.jpg"
+      designImg: "/img/1.jpg",
+      fullImg: "/img/2.jpg"
     },
     {
       id: 4,
       name: "Chrome Plateado con Negro",
       description: "Brillo metálico moderno",
-      designImg: "/images/designs/design4.png",
-      fullImg: "/images/nails/nail4.jpg"
+      designImg: "/img/1",
+      fullImg: "/img/2.jpg"
     },
     {
       id: 5,
       name: "Corazones 3D Rosa",
       description: "Diseño juguetón y volumétrico",
-      designImg: "/images/designs/design5.png",
-      fullImg: "/images/nails/nail5.jpg"
+      designImg: "/img/1",
+      fullImg: "/img/2.jpg"
     },
   ];
 
@@ -82,7 +82,7 @@ const Galeria = () => {
                   <div className="position-relative mx-auto" style={{ width: '300px', height: '420px' }}>
                     {/* Uña base */}
                     <img 
-                      src="/images/base-nail.png" 
+                      src="/img/1.jpg" 
                       alt="Uña base" 
                       className="position-absolute img-fluid"
                       style={{ zIndex: 1, filter: 'drop-shadow(0 15px 25px rgba(0,0,0,0.2))' }}

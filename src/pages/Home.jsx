@@ -9,7 +9,7 @@ const Home = () => {
       {/* HERO */}
       <header className="min-vh-100 d-flex align-items-center position-relative overflow-hidden"
               style={{
-                background: 'linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.9)), url("/images/hero-nails.jpg") center/cover no-repeat',
+                background: 'linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.9)), url("/img/2.jpg") center/cover no-repeat',
                 color: '#fff'
               }}>
         <div className="container position-relative z-3">
@@ -47,7 +47,7 @@ const Home = () => {
               </a>
             </div>
             <div className="col-lg-6 text-center">
-              <img src="/images/ruleta-preview.png" alt="Ruleta" className="img-fluid rounded-4 shadow" 
+              <img src="/img/1.png" alt="Ruleta" className="img-fluid rounded-4 shadow" 
                    style={{ border: '12px solid #FF4DA6', maxHeight: '380px' }} />
             </div>
           </div>
@@ -62,7 +62,7 @@ const Home = () => {
             {[1,2,3,4].map(i => (
               <div key={i} className="col-md-6 col-lg-3">
                 <div className="card border-0 shadow-sm h-100">
-                  <img src={`/images/nail${i}.jpg`} className="card-img-top" style={{ height: '260px', objectFit: 'cover' }} alt="" />
+                  <img src={`/img/${i}.jpg`} className="card-img-top" style={{ height: '260px', objectFit: 'cover' }} alt="" />
                   <div className="card-body text-center">
                     <h5 className="fw-bold">Diseño {i}</h5>
                     <small className="text-muted">Rosa chicle • Negro • Premium</small>
@@ -82,7 +82,7 @@ const Home = () => {
         <div className="container">
           <div className="row align-items-center g-5">
             <div className="col-lg-5">
-              <img src="/images/ana-profile.jpg" alt="Ana" className="img-fluid rounded-4 shadow-lg" 
+              <img src="/img/2.jpg" alt="Ana" className="img-fluid rounded-4 shadow-lg" 
                    style={{ border: '10px solid #FF4DA6' }} />
             </div>
             <div className="col-lg-7">

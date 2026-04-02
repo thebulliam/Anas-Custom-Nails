@@ -9,14 +9,14 @@ const Ruleta = () => {
   const wheelRef = useRef(null);
 
   const designs = [
-    { id: 1, name: "Rosa Chicle Chrome", color: "#FF4DA6", emoji: "💖", img: "/images/designs/design1.png" },
-    { id: 2, name: "Negro Mate con Oro", color: "#121212", emoji: "✨", img: "/images/designs/design2.png" },
-    { id: 3, name: "Floral Rosa y Negro", color: "#FF69B4", emoji: "🌸", img: "/images/designs/design3.png" },
-    { id: 4, name: "Chrome Plateado", color: "#C0C0C0", emoji: "🌟", img: "/images/designs/design4.png" },
-    { id: 5, name: "Corazones 3D", color: "#FF1493", emoji: "❤️", img: "/images/designs/design5.png" },
-    { id: 6, name: "Minimal Líneas Negras", color: "#1A1A1A", emoji: "⚡", img: "/images/designs/design6.png" },
-    { id: 7, name: "Glitter Rosa Intenso", color: "#FF4DA6", emoji: "🌈", img: "/images/designs/design7.png" },
-    { id: 8, name: "Efecto Mármol Negro", color: "#2C2C2C", emoji: "🖤", img: "/images/designs/design8.png" },
+    { id: 1, name: "Rosa Chicle Chrome", color: "#FF4DA6", emoji: "💖", img: "/img/1.jpg" },
+    { id: 2, name: "Negro Mate con Oro", color: "#121212", emoji: "✨", img: "/img/1.jpg" },
+    { id: 3, name: "Floral Rosa y Negro", color: "#FF69B4", emoji: "🌸", img: "/img/1.jpg" },
+    { id: 4, name: "Chrome Plateado", color: "#C0C0C0", emoji: "🌟", img: "/img/1.jpg" },
+    { id: 5, name: "Corazones 3D", color: "#FF1493", emoji: "❤️", img: "/img/1.jpg" },
+    { id: 6, name: "Minimal Líneas Negras", color: "#1A1A1A", emoji: "⚡", img: "/img/1.jpg" },
+    { id: 7, name: "Glitter Rosa Intenso", color: "#FF4DA6", emoji: "🌈", img: "/img/1.jpg" },
+    { id: 8, name: "Efecto Mármol Negro", color: "#2C2C2C", emoji: "🖤", img: "/img/1.jpg" },
   ];
 
   const spinWheel = () => {
