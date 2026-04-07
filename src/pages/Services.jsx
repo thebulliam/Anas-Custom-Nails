@@ -45,10 +45,10 @@ const Servicios = () => {
       <Navbar />
 
       {/* Hero Servicios */}
-      <header className="py-5 text-white text-center" style={{ backgroundColor: '#121212', paddingTop: '100px' }}>
+      <header className="py-5 text-white text-center d-flex justify-content-center align-items-center" style={{ backgroundColor: '#121212', height: '500px'}}>
         <div className="container py-5">
           <h1 className="display-4 fw-bold mb-3">
-            Nuestros <span style={{ color: '#FF4DA6' }}>Servicios</span>
+            Nuestros <span style={{ color: '#f694ab' }}>Servicios</span>
           </h1>
           <p className="lead mx-auto" style={{ maxWidth: '700px' }}>
             Desde la manicura más sencilla hasta creaciones únicas de nail art. Todo hecho con cariño y materiales premium.
@@ -65,7 +65,7 @@ const Servicios = () => {
                 <div className="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                   {/* Cabecera con color */}
                   <div className="p-4 text-white" style={{ 
-                    background: 'linear-gradient(135deg, #FF4DA6, #c0266f)' 
+                    background: 'linear-gradient(135deg, #f694ab, #c0266f)' 
                   }}>
                     <div className="d-flex justify-content-between align-items-center">
                       <h3 className="fw-bold mb-0">{servicio.titulo}</h3>
@@ -84,7 +84,7 @@ const Servicios = () => {
                   <div className="card-body p-4">
                     <p className="text-muted">{servicio.descripcion}</p>
 
-                    <h6 className="mt-4 mb-3 fw-semibold" style={{ color: '#FF4DA6' }}>
+                    <h6 className="mt-4 mb-3 fw-semibold" style={{ color: '#f694ab' }}>
                       ¿Qué incluye?
                     </h6>
                     <ul className="list-unstyled">
@@ -124,7 +124,7 @@ const Servicios = () => {
         <div className="container">
           <div className="row text-center">
             <div className="col-lg-8 mx-auto">
-              <h2 className="display-5 fw-bold mb-4" style={{ color: '#FF4DA6' }}>
+              <h2 className="display-5 fw-bold mb-4" style={{ color: '#f694ab' }}>
                 ¿Por qué elegir Ana's Custom Nails?
               </h2>
               <p className="lead mb-5">Calidad, higiene y atención personalizada en cada visita</p>
@@ -148,7 +148,7 @@ const Servicios = () => {
             </div>
             <div className="col-md-4">
               <div className="mb-3">
-                <i className="bi bi-heart-fill" style={{ color: '#FF4DA6', fontSize: '2.8rem' }}></i>
+                <i className="bi bi-heart-fill" style={{ color: '#f694ab', fontSize: '2.8rem' }}></i>
               </div>
               <h5>Atención Personalizada</h5>
               <p className="text-white-50">Cada diseño es creado pensando en ti y en tu estilo.</p>

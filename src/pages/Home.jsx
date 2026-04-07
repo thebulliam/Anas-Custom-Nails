@@ -9,20 +9,20 @@ const Home = () => {
       {/* HERO */}
       <header className="min-vh-100 d-flex align-items-center position-relative overflow-hidden"
               style={{
-                background: 'linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.9)), url("/img/2.jpg") center/cover no-repeat',
+                background: 'linear-gradient(rgba(18,18,18,0.5), rgba(18,18,18,0.5)), url("/img/bg.jpg") center/cover no-repeat',
                 color: '#fff'
               }}>
         <div className="container position-relative z-3">
           <div className="row">
             <div className="col-lg-8 mx-auto text-center">
               <h1 className="display-1 fw-bold mb-3" style={{ letterSpacing: '-2px' }}>
-                ANA'S <span style={{ color: '#FF4DA6' }}>CUSTOM NAILS</span>
+                ANA'S <span style={{ color: '#f694ab' }}>CUSTOM NAILS</span>
               </h1>
-              <p className="lead fs-3 mb-5">Uñas personalizadas • Rosa chicle & Negro • Diseños únicos</p>
+              <p className="lead fs-3 mb-5">Uñas personalizadas • Diseños únicos</p>
               
               <div className="d-flex flex-column flex-md-row gap-3 justify-content-center">
                 <a href="#ruleta-teaser" className="btn btn-lg px-5 py-3 fw-bold" 
-                   style={{ backgroundColor: '#FF4DA6', color: '#fff', borderRadius: '50px' }}>
+                   style={{ backgroundColor: '#f694ab', color: '#fff', borderRadius: '50px' }}>
                   <i className="bi bi-sparkles me-2"></i> GIRAR LA RULETA
                 </a>
                 <a href="#galeria-teaser" className="btn btn-lg px-5 py-3 border border-white text-white fw-bold" 
@@ -47,8 +47,8 @@ const Home = () => {
               </a>
             </div>
             <div className="col-lg-6 text-center">
-              <img src="/img/1.png" alt="Ruleta" className="img-fluid rounded-4 shadow" 
-                   style={{ border: '12px solid #FF4DA6', maxHeight: '380px' }} />
+              <img src="/img/1.jpg" alt="Ruleta" className="img-fluid rounded-4 shadow" 
+                   style={{ border: '12px solid #f694ab', maxHeight: '380px' }} />
             </div>
           </div>
         </div>
@@ -78,20 +78,26 @@ const Home = () => {
       </section>
 
       {/* SOBRE MÍ (integrado aquí) */}
-      <section className="py-5" style={{ backgroundColor: '#f8f9fa' }}>
+      <div className="container" style={{ backgroundColor: '#f8f9fa' }}>
         <div className="container">
-          <div className="row align-items-center g-5">
+          <div className="row align-items-center">
             <div className="col-lg-5">
               <img src="/img/2.jpg" alt="Ana" className="img-fluid rounded-4 shadow-lg" 
-                   style={{ border: '10px solid #FF4DA6' }} />
+                   style={{ border: '10px solid #f694ab' }} />
             </div>
-            <div className="col-lg-7">
+            <div className="col-lg-5">
               <h2 className="display-5 fw-bold mb-4">Hola, soy Ana</h2>
-              <p className="lead">Llevo más de 6 años creando uñas que cuentan tu personalidad. Me apasiona combinar el rosa chicle con el negro para darte un look elegante y potente.</p>
-              <p>En mi estudio cada manicura es única. Uso solo productos premium y siempre busco que te vayas enamorada de tu diseño.</p>
+              <p className="lead">
+                Llevo más de 6 años creando uñas que cuentan tu personalidad. Me apasiona combinar 
+                el rosa chicle con el negro para darte un look elegante y potente.
+              </p>
+              <p>
+                En mi estudio cada manicura es única. Uso solo productos premium y siempre busco que 
+                te vayas enamorada de tu diseño.
+              </p>
               
               {/* Certificados */}
-              <div className="mt-5">
+              <div className="my-5">
                 <h5 className="fw-bold mb-3">Certificados y formación</h5>
                 <div className="d-flex flex-wrap gap-3">
                   <div className="badge bg-dark text-white px-4 py-3 fs-6">Técnica Gel Avanzada</div>
@@ -103,7 +109,7 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+      </div>
 
       {/* CONTACTO RÁPIDO (integrado en Home) */}
       <section className="py-5 text-white" style={{ backgroundColor: '#121212' }}>
@@ -113,7 +119,7 @@ const Home = () => {
           
           <a href="https://wa.me/XXXXXXXXX" target="_blank" rel="noopener noreferrer"
              className="btn btn-lg px-5 py-3 fw-bold" 
-             style={{ backgroundColor: '#FF4DA6', color: '#fff', borderRadius: '50px' }}>
+             style={{ backgroundColor: '#f694ab', color: '#fff', borderRadius: '50px' }}>
             <i className="bi bi-whatsapp me-2"></i> +34 XXX XXX XXX
           </a>
           
@@ -128,7 +134,7 @@ const Home = () => {
             <div className="input-group mb-3">
               <input type="tel" name="telefono" className="form-control" placeholder="WhatsApp" required />
             </div>
-            <button type="submit" className="btn w-100 py-3" style={{ backgroundColor: '#FF4DA6', color: '#fff' }}>
+            <button type="submit" className="btn w-100 py-3" style={{ backgroundColor: '#f694ab', color: '#fff' }}>
               Enviar mensaje
             </button>
           </form>

@@ -1,0 +1,11 @@
+.footer ul li a {
+	color: #fff;
+    letter-spacing: 3px;
+	text-decoration: none;
+}
+
+.footer ul li a:hover,
+.footer ul li a.selected {
+    color: #f694ab;
+    transition: all 0.3s ease-in-out;
+}

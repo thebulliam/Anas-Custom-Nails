@@ -20,3 +20,14 @@ body {
 .card:hover {
   transform: translateY(-10px);
 }
+
+@media (max-width: 768px) {
+    .wheel {
+        width: 300px!important;
+        height: 300px!important;
+    }
+
+    .btn {
+        
+    }
+}

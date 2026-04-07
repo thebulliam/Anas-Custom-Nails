@@ -17,34 +17,34 @@ const Galeria = () => {
       name: "Rosa Chicle Chrome",
       description: "Efecto espejo intenso en rosa chicle",
       designImg: "/img/1.jpg",
-      fullImg: "/img/2.jpg"
+      fullImg: "/img/1.jpg"
     },
     {
       id: 2,
       name: "Negro Mate con Líneas Doradas",
       description: "Estilo minimalista y elegante",
       designImg: "/img/1.jpg",
-      fullImg: "/img/2.jpg"
+      fullImg: "/img/1.jpg"
     },
     {
       id: 3,
       name: "Floral Rosa y Negro",
       description: "Diseño romántico con flores delicadas",
-      designImg: "/img/1.jpg",
-      fullImg: "/img/2.jpg"
+      designImg: "/img/bg.jpg",
+      fullImg: "/img/bg.jpg"
     },
     {
       id: 4,
       name: "Chrome Plateado con Negro",
       description: "Brillo metálico moderno",
-      designImg: "/img/1",
-      fullImg: "/img/2.jpg"
+      designImg: "/img/1.jpg",
+      fullImg: "/img/bg.jpg"
     },
     {
       id: 5,
       name: "Corazones 3D Rosa",
       description: "Diseño juguetón y volumétrico",
-      designImg: "/img/1",
+      designImg: "/img/bg.jpg",
       fullImg: "/img/2.jpg"
     },
   ];
@@ -54,10 +54,10 @@ const Galeria = () => {
       <Navbar />
 
       {/* Hero Galería */}
-      <header className="py-5 text-white text-center" style={{ backgroundColor: '#121212', paddingTop: '100px' }}>
+      <header className="py-5 text-white text-center d-flex justify-content-center align-items-center" style={{ backgroundColor: '#121212', height: '500px'}}>
         <div className="container py-5">
           <h1 className="display-4 fw-bold mb-3">
-            Galería de <span style={{ color: '#FF4DA6' }}>Creaciones</span>
+            Galería de <span style={{ color: '#f694ab' }}>Creaciones</span>
           </h1>
           <p className="lead">Descubre mis trabajos y prueba cómo quedarían en una uña real</p>
         </div>
@@ -105,7 +105,7 @@ const Galeria = () => {
                   </div>
 
                   <div className="mt-4">
-                    <h4 style={{ color: '#FF4DA6' }}>{nailDesigns[currentDesign].name}</h4>
+                    <h4 style={{ color: '#f694ab' }}>{nailDesigns[currentDesign].name}</h4>
                     <p className="text-muted">{nailDesigns[currentDesign].description}</p>
                   </div>
                 </div>
@@ -141,7 +141,7 @@ const Galeria = () => {
                               width: '100%', 
                               height: '120px', 
                               objectFit: 'cover',
-                              border: currentDesign === index ? '4px solid #FF4DA6' : 'none'
+                              border: currentDesign === index ? '4px solid #f694ab' : 'none'
                             }}
                           />
                           <small className="text-white d-block fw-medium">{design.name}</small>
@@ -159,7 +159,7 @@ const Galeria = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-lg px-5"
-                  style={{ backgroundColor: '#FF4DA6', color: '#fff', borderRadius: '50px' }}
+                  style={{ backgroundColor: '#f694ab', color: '#fff', borderRadius: '50px' }}
                 >
                   <i className="bi bi-whatsapp me-2"></i> Quiero este diseño
                 </a>
@@ -172,7 +172,7 @@ const Galeria = () => {
       {/* Galería tradicional */}
       <section className="py-5" style={{ backgroundColor: '#121212', color: '#fff' }}>
         <div className="container">
-          <h2 className="text-center display-5 fw-bold mb-5" style={{ color: '#FF4DA6' }}>Todos mis trabajos</h2>
+          <h2 className="text-center display-5 fw-bold mb-5" style={{ color: '#f694ab' }}>Todos mis trabajos</h2>
           
           <div className="row g-4">
             {nailDesigns.map((design) => (
